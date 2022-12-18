@@ -51,4 +51,8 @@ I ran a logistic regression model on each feature, paired up with 'binary_winner
 * ## k-Nearest Neighbor:
 This model finds the similarities between test data and training data then tests that data within categories most similar. This was the second best performing model with a .66 accuracy score.
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/knncm.png)
+* ## Random Forest Feature Importance 
+Feature Importance assigns a score to predictors or features based on their accuracy in regard to the response variable. 
+
+
 
