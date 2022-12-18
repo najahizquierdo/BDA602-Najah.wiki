@@ -45,8 +45,9 @@ To further analyze the relationship I created a histogram and violin plot for ea
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/hometeamobviolin.png)
 
 ## Brute Force 
-I utilized Brute Force to gauge the correlation between independent predictors in order to determine 
+I utilized Brute Force to gauge the correlation between independent predictors in order to determine
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/meanofresp.png)
+This presented several issues for me because I was unable to minimize the amount of NAs in the data, so there are several gaps. 
 
 
 ## Mean of Response 
@@ -54,7 +55,7 @@ I utilized Brute Force to gauge the correlation between independent predictors i
 Next, I utilized Binned Mean of Response tables with the mean squared difference of each predictor with the response variable. 
 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/newplot%20(1).png)
-
+I was finally able to figure this one out, initially all of my bins were coming up as the same size. I realized it was an issue with the actual plot, I was passing the incorrect value.
 
 *** 
 
@@ -73,5 +74,11 @@ This model finds the similarities between test data and training data then tests
 Feature Importance assigns a score to predictors or features based on their accuracy in regard to the response variable. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/feature_imp.png)
 * Here we can see the home team's bb9 and era score fairly high in regard to the response variable. 
+
+
+
+
+# Docker 
+Docker compose was definitely a learning process. I was finally able to connect my python file after alot of trial and error. I was having issues connecting the socket but I finally was able to find a work around. I added the container name as the database name and then installed Jinja2 and that seemed to clear everything up. To run this program just hit docker compose build and docker compose up :)
 
 
