@@ -53,6 +53,7 @@ This model finds the similarities between test data and training data then tests
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/knncm.png)
 * ## Random Forest Feature Importance 
 Feature Importance assigns a score to predictors or features based on their accuracy in regard to the response variable. 
-
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/feature_imp.png)
+* Here we can see the home team's bb9 and era score fairly high in regard to the response variable. 
 
 
