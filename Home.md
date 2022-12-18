@@ -1,4 +1,5 @@
 # **BDA-602 Machine Learning For Predicting Home Team Wins 
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/baseball_stats.jpg)
 
 # **Data Preparation**
 ## **Data Source:** 
