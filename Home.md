@@ -48,8 +48,11 @@ To further analyze the relationship I created a histogram and violin plot for ea
 I utilized Brute Force to gauge the correlation between independent predictors in order to determine 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/meanofresp.png)
 
+
 ##Mean of Response 
+
 Next, I utilized Binned Mean of Response tables with the mean squared difference of each predictor with the response variable. 
+
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/newplot%20(1).png)
 
 
