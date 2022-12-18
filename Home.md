@@ -44,12 +44,12 @@ To further analyze the relationship I created a histogram and violin plot for ea
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/hometeamobphist.png)
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/hometeamobviolin.png)
 
-##Brute Force 
+## Brute Force 
 I utilized Brute Force to gauge the correlation between independent predictors in order to determine 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/meanofresp.png)
 
 
-##Mean of Response 
+## Mean of Response 
 
 Next, I utilized Binned Mean of Response tables with the mean squared difference of each predictor with the response variable. 
 
