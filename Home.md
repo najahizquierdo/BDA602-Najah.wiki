@@ -1,7 +1,7 @@
 # BDA-602 Machine Learning For Predicting Home Team Wins 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/baseball_stats.jpg)
 # The Project
-
+Baseball relies heavily on statistical calculations in order to make predictions and improve performance. There are many determining factors in predicting the outcome of a game. This project aims to create new features based on statistical calculations within a given game, with these features we will determine what causes for a home team win. 
 # **Data Preparation**
 ## **Data Source:** 
 We utilized a historical database with over 30 tables. This included stats for games, batters, pitchers, stadiums, leagues, etc. 
@@ -40,8 +40,18 @@ I utilized a correlation matrix to examine the independent variables within the 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/corr_matrix.png?raw=true)
 ***
 ## Violin Plots and Histograms
+To further analyze the relationship I created a histogram and violin plot for each predictor and the response variable.
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/hometeamobphist.png)
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/hometeamobviolin.png)
 
 ##Brute Force 
+I utilized Brute Force to gauge the correlation between independent predictors in order to determine 
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/meanofresp.png)
+
+##Mean of Response 
+Next, I utilized Binned Mean of Response tables with the mean squared difference of each predictor with the response variable. 
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/newplot%20(1).png)
+
 
 *** 
 
@@ -50,9 +60,12 @@ I utilized a correlation matrix to examine the independent variables within the 
 I ran a logistic regression model on each feature, paired up with 'binary_winner' to analyze the correlation coefficient, p-values, and t-values. My model had a lot of discrepancies and was not showing any linear relationships. The confusion matrix showed that this model had .71 accuracy. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logreg.png)
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logregcm.png)
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logregtable.png)
+
 * ## k-Nearest Neighbor:
 This model finds the similarities between test data and training data then tests that data within categories most similar. This was the second best performing model with a .66 accuracy score.
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/knncm.png)
+
 * ## Random Forest Feature Importance 
 Feature Importance assigns a score to predictors or features based on their accuracy in regard to the response variable. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/feature_imp.png)
