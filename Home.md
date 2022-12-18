@@ -37,13 +37,18 @@ My features, with the exception of game_winner were all continuous. For the sake
 I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/corr_matrix.png?raw=true)
 ***
+## Violin Plots and Histograms
+
+##Brute Force 
+
+*** 
 
 # **Models**
 * ## Logistic Regression
 I ran a logistic regression model on each feature, paired up with 'binary_winner' to analyze the correlation coefficient, p-values, and t-values. My model had a lot of discrepancies and was not showing any linear relationships. The confusion matrix showed that this model had .71 accuracy. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logreg.png)
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logregcm.png)
-***
-* ##Brute Force 
-
+* ## k-Nearest Neighbor:
+This model finds the similarities between test data and training data then tests that data within categories most similar. This was the second best performing model with a .66 accuracy score.
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/knncm.png)
 
